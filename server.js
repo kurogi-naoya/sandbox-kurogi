@@ -1,4 +1,4 @@
-/*
+
 const express = require('express');
 const path = require('path');
 
@@ -16,10 +16,4 @@ app.get('/', (req, res) => {
 app.listen(PORT, () => {
   console.log(`サーバーが起動しました: http://localhost:${PORT}`);
 });
-*/
-
-const express = require('express');
-const app = express();
-app.get('/', (req, res) => res.send('Hello from Node.js!'));
-app.listen(3000, () => console.log('Server running on port 3000'));
 
